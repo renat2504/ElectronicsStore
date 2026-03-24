@@ -1,0 +1,5 @@
+.venv/
+.idea/
+__pycache__/
+*.pyc
+my_store.db
